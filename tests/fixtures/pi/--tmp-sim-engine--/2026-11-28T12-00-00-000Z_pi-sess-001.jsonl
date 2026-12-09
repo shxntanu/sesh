@@ -1,0 +1,4 @@
+{"type":"session","version":3,"id":"pi-sess-001","timestamp":"2026-11-28T12:00:00.000Z","cwd":"/tmp/sim-engine"}
+{"type":"session_info","id":"info1","timestamp":"2026-11-28T12:00:01.000Z","name":"HTTP trigger for YAML dump"}
+{"type":"message","id":"m1","timestamp":"2026-11-28T12:00:02.000Z","message":{"role":"user","content":[{"type":"text","text":"Switch startup YAML export to an on-demand HTTP POST endpoint."}]}}
+{"type":"message","id":"m2","timestamp":"2026-11-28T12:00:05.000Z","message":{"role":"assistant","content":[{"type":"text","text":"Added POST /debug/dump-yaml handler wired into the admin router."}]}}

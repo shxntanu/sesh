@@ -1,0 +1,4 @@
+{"type":"title","v":1,"title":"󰒝 MAC: Review client randomization PRs","source":"auto","updatedAt":"2026-11-29T08:00:00.000Z"}
+{"type":"session","version":3,"id":"omp-sess-001","timestamp":"2026-11-29T07:55:00.000Z","cwd":"/tmp/wifi-sim"}
+{"type":"message","id":"m1","timestamp":"2026-11-29T07:56:00.000Z","message":{"role":"user","content":[{"type":"text","text":"Audit the BSSID rotation timer for edge cases during roaming."}]}}
+{"type":"message","id":"m2","timestamp":"2026-11-29T07:56:30.000Z","message":{"role":"assistant","content":[{"type":"text","text":"Found a race condition when reassociation triggers before timer cancellation."}]}}

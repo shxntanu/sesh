@@ -1,0 +1,3 @@
+{"role":"user","message":{"content":[{"type":"text","text":"<timestamp>Tuesday, Nov 17, 2026, 3:59 PM (UTC+5:30)</timestamp>\n<user_query>\nAdd Kubernetes liveness probe to the Go gateway.\n</user_query>"}]}}
+{"role":"assistant","message":{"content":[{"type":"text","text":"Added /healthz endpoint and configured livenessProbe in deployment.yaml."}]}}
+{"type":"turn_ended","status":"success"}

@@ -1,0 +1,4 @@
+{"type":"mode","mode":"normal","sessionId":"claude-test-001"}
+{"type":"user","sessionId":"claude-test-001","cwd":"/tmp/demo-app","timestamp":"2026-12-01T10:00:00.000Z","message":{"role":"user","content":"How do I configure Redis connection pooling in Bun?"}}
+{"type":"assistant","sessionId":"claude-test-001","cwd":"/tmp/demo-app","timestamp":"2026-12-01T10:00:05.000Z","message":{"role":"assistant","content":[{"type":"thinking","thinking":"Thinking about Redis"},{"type":"text","text":"Use Bun.redis with maxRetries and connection pooling options in your service layer."}]}}
+{"type":"custom-title","sessionId":"claude-test-001","customTitle":"Redis pooling setup"}
