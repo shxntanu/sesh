@@ -1,0 +1,21 @@
+{
+  "name": "sesh",
+  "version": "0.1.0",
+  "description": "Unified agentic session search & launcher CLI across Claude Code, Codex, Cursor, Grok Build, pi, oh-my-pi, and T3 Code",
+  "module": "bin/sesh.ts",
+  "type": "module",
+  "bin": {
+    "sesh": "./bin/sesh.ts"
+  },
+  "scripts": {
+    "start": "bun run bin/sesh.ts",
+    "test": "bun test",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
