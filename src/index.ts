@@ -8,7 +8,8 @@ import { createSearchEngine } from "./search/index.ts";
 import { runTui } from "./tui/app.ts";
 import { ALL_HARNESS_IDS, type HarnessId } from "./types.ts";
 
-const VERSION = "0.1.0";
+// The release script embeds the release version in standalone binaries.
+const VERSION = Bun.env.SESH_VERSION ?? "0.1.0";
 
 function printHelp(): void {
   console.log(`sesh v${VERSION} — Unified Agentic Session Search & Launcher CLI
